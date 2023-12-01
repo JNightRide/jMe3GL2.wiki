@@ -7,3 +7,5 @@
 ¡Bienvenido a la documentación oficial de **jMe3GL2**!
 
 ## Antes de que empieces
+
+Antes de que empieces con esta serie de tutoriales, primero debes tener conocimientos previos del lenguaje Java, conocer la base de jMonkeyEngine 3 así como Dyn4j.
