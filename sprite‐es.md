@@ -6,7 +6,7 @@ Para crear tu primer modelo 2.5D basta con generar los siguientes objetos:
 Sprite sprite = new Sprite(1, 1);
 
 Geometry geom = new Geometry("Geom", sprite);
-geom.setMaterial(MaterialUtilities.getUnshadedMaterialFromClassPath(assetManager, "Textures/blue_body_square_01.png"));;
+geom.setMaterial(MaterialUtilities.getUnshadedMaterialFromClassPath(assetManager, "Textures/blue_body_square_01.png"));
 geom.setQueueBucket(RenderQueue.Bucket.Transparent);
 ```
 
