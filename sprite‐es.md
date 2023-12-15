@@ -37,3 +37,8 @@ los siguientes son:
 | `flipH(bool)`    | void   | Puede voltear la textura de tu modelo horizontalmente   |
 | `flipV(bool)`    | void   | Puede voltear la textura de tu modelo verticalmente  |
 | `showIndex(int c, int r)`    | void   | Si la textura cuenta con más de una imagen en ella, selecciona una nueva según la posición dada.|
+
+
+***
+
+> [Siguiente](https://github.com/JNightRide/jMe3GL2/wiki/terreno%E2%80%90es)
