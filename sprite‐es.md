@@ -36,4 +36,4 @@ los siguientes son:
 |----------|----------|----------|
 | `flipH(bool)`    | void   | Puede voltear la textura de tu modelo horizontalmente   |
 | `flipV(bool)`    | void   | Puede voltear la textura de tu modelo verticalmente  |
-| `showIndex(int colPosition, int rowPosition)`    | void   | Si la textura cuenta con más de una imagen en ella, selecciona una nueva según la posición dada.|
+| `showIndex(int c, int r)`    | void   | Si la textura cuenta con más de una imagen en ella, selecciona una nueva según la posición dada.|
