@@ -33,5 +33,5 @@ floor.setLocalTranslation(0, -4, 0);
 
 Claro, una simple geometría estática (suelo) sólo sirve para decorar nuestro mundo,  para dar vida a ello aplicaremos física (Click en siguiente).
 
-> [Atrás ](https://github.com/JNightRide/jMe3GL2/wiki/sprite%E2%80%90es) [Siguiente](https://github.com/JNightRide/jMe3GL2/wiki/fisica%E2%80%90es)
+> [Atrás ](https://github.com/JNightRide/jMe3GL2/wiki/sprite%E2%80%90es) - [Siguiente](https://github.com/JNightRide/jMe3GL2/wiki/fisica%E2%80%90es)
 
