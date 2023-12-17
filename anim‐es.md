@@ -67,3 +67,24 @@ rootNode.attachChild(animGeom);
 Es una combinación entre IndexAnimatedSprite y AnimatedSprite, con este tipo de animaciones podemos unir dos texturas animadas en una sola (independientemete) y recorrerlas con posiciones. 
 
 ### Ejemplo:
+```java
+Geometry boxGeom = new Geometry("AnimBox", new Sprite(1, 1, 7, 1, 0, 0));
+boxGeom.setMaterial(MaterialUtilities.getUnshadedMaterialFromClassPath(assetManager, "Textures/000-01.png"));
+boxGeom.setQueueBucket(RenderQueue.Bucket.Transparent);
+
+RibbonBoxAnimationSprite ribbonBoxAnimationSprite = new RibbonBoxAnimationSprite();
+ribbonBoxAnimationSprite.addAnimation("01", new RibbonBox[] {
+    new RibbonBox(TextureUtilities.getTextureFromClassPath(assetManager, "Textures/000-01.png"), new int[] {0, 1, 2, 3, 4, 5, 6}, 7, 1),
+    new RibbonBox(TextureUtilities.getTextureFromClassPath(assetManager, "Textures/000-02.png"), new int[] {0, 1, 2, 3, 4, 5, 6}, 7, 1)
+});
+
+boxGeom.addControl(ribbonBoxAnimationSprite);
+
+ribbonBoxAnimationSprite.setSpeed(0.60F);
+ribbonBoxAnimationSprite.playAnimation("01", 0.1F);
+
+rootNode.attachChild(boxGeom);
+```
+
+***
+> [Siguiente](https://github.com/JNightRide/jMe3GL2/wiki/tilemap%E2%80%90es)
