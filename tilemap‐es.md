@@ -1,6 +1,6 @@
 # Clase - TileMap
 
-## TileMap - Simples 
+## TileMap - Simple
 
 Los **TileMap** en **jMe3GL2** son un conjunto de geometrías (sprite) procesadas por un ‘renderizador’ que aplica las propiedades correspondientes a cada una de sus hojas.
 
@@ -25,7 +25,7 @@ rootNode.attachChild(myMap);
 
 En este caso hay 22 x 12, se utiliza lo siguiente `getTileMap(String id, String path, int cs, int rs, AssetManager assetManager)` para generar un nodo mapa; `getTile(int cp, int rp, float w, float h, float x, float y, float z, boolean coll)` para generar un **Tile** con las propiedades predeterminadas donde se especifica la posición que tomará este sprite, el tamaño así como su cuerpo físico.
 
-## TileMap - Avanzados
+## TileMap - Avanzado
 
 Es posible que el método anterior quede corto, para ello es necesario crear una renderizador personalizado para tus TileMap, implementando:
 
