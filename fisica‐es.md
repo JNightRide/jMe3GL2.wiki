@@ -109,7 +109,7 @@ rootNode.attachChild(bg);
 ...
 ```
 
-Hasta este punto ya sabes crear tus modelos ‘2D’ sin ningún problema, utilizas física en tus escenas. Con las articulaciones, Dyn4j proporciona soporte para ello; solo necesitas imaginación para ello ([ejemplos dyn4j](https://github.com/dyn4j/dyn4j-samples))
+Hasta este punto ya sabes crear tus modelos ‘2D’ sin ningún problema, utilizas física en tus escenas. Con las articulaciones, Dyn4j proporciona soporte para ello; solo necesitas imaginación ([ejemplos dyn4j](https://github.com/dyn4j/dyn4j-samples))
 
 
 ***
