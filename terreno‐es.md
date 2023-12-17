@@ -29,9 +29,6 @@ floor.setMaterial(MaterialUtilities.getUnshadedMaterialFromClassPath(assetManage
 floor.setLocalTranslation(0, -4, 0);
 ```
 
-Claro, una simple geometría estática (suelo) sólo sirve para decorar nuestro mundo,  para dar vida a ello aplicaremos física
-
-
 ***
 
 Claro, una simple geometría estática (suelo) sólo sirve para decorar nuestro mundo,  para dar vida a ello aplicaremos física (Click en siguiente).
