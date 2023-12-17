@@ -35,9 +35,11 @@ rootNode.attachChild(animIndexGeom);
 
 Es similar a `IndexAnimatedSprite` con la diferencias que las texturas son independientes.
 
+### Ejemplo:
 ```java
 Geometry animGeom = new Geometry("Anim", new Sprite(0.5F, 0.5F));
 animGeom.setMaterial(MaterialUtilities.getUnshadedMaterialFromClassPath(assetManager, "Textures/playerRed_walk1.png"));
+animGeom.setQueueBucket(RenderQueue.Bucket.Transparent);
 
 AnimatedSprite animatedSprite = new AnimatedSprite();
 animatedSprite.addAnimation("walk", new Texture[] {
@@ -59,3 +61,9 @@ animatedSprite.playAnimation("walk", 0.08F);
 rootNode.attachChild(animGeom);
 
 ```
+
+##  RibbonBoxAnimationSprite
+
+Es una combinación entre IndexAnimatedSprite y AnimatedSprite, con este tipo de animaciones podemos unir dos texturas animadas en una sola (independientemete) y recorrerlas con posiciones. 
+
+### Ejemplo:
