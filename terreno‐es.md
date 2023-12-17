@@ -36,5 +36,5 @@ Claro, una simple geometría estática (suelo) sólo sirve para decorar nuestro 
 
 Claro, una simple geometría estática (suelo) sólo sirve para decorar nuestro mundo,  para dar vida a ello aplicaremos física (Click en siguiente).
 
-[Siguiente]()
+> [Siguiente](https://github.com/JNightRide/jMe3GL2/wiki/fisica%E2%80%90es)
 
