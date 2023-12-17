@@ -113,4 +113,4 @@ Hasta este punto ya sabes crear tus modelos ‘2D’ sin ningún problema, utili
 
 
 ***
-> [Siguiente]()
+> [Siguiente](https://github.com/JNightRide/jMe3GL2/wiki/tilemap%E2%80%90es)
