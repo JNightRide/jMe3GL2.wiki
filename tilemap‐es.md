@@ -196,3 +196,5 @@ tileMapPer.addTile(tile);
 Cada Tile obligatoriamente cuenta con un objeto Properties donde se aloja las características de cada sprite. Este objeto puede almacenar todo los tipos de datos primitivos, Savable, Buffer y números de gran tamaño. 
 
 Requiere un poco más de trabajo, pero el resultado puede asombrarte. Todo depende de tu imaginación…
+
+> NOTA: La propiedad **Id** es un identificador único, esto se puede omitir anulando el método `addTile(final Tile tile)`. 
