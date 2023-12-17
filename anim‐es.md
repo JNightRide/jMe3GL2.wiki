@@ -34,3 +34,28 @@ rootNode.attachChild(animIndexGeom);
 ## AnimatedSprite
 
 Es similar a `IndexAnimatedSprite` con la diferencias que las texturas son independientes.
+
+```java
+Geometry animGeom = new Geometry("Anim", new Sprite(0.5F, 0.5F));
+animGeom.setMaterial(MaterialUtilities.getUnshadedMaterialFromClassPath(assetManager, "Textures/playerRed_walk1.png"));
+
+AnimatedSprite animatedSprite = new AnimatedSprite();
+animatedSprite.addAnimation("walk", new Texture[] {
+    TextureUtilities.getTextureFromClassPath(assetManager, "Textures/playerRed_walk1.png"),
+    TextureUtilities.getTextureFromClassPath(assetManager, "Textures/playerRed_walk2.png"),
+    TextureUtilities.getTextureFromClassPath(assetManager, "Textures/playerRed_walk3.png"),
+    TextureUtilities.getTextureFromClassPath(assetManager, "Textures/playerRed_walk4.png"),
+    TextureUtilities.getTextureFromClassPath(assetManager, "Textures/playerRed_walk5.png")
+});
+
+animGeom.addControl(animatedSprite);
+animGeom.move(1,0,0);
+
+animatedSprite.setSpeed(0.60F);
+animatedSprite.setDynamic(true);
+animatedSprite.setScaleType(ScaleType.GL2_HEIGHT);
+animatedSprite.playAnimation("walk", 0.08F);
+
+rootNode.attachChild(animGeom);
+
+```
