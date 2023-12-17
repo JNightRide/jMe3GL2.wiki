@@ -36,6 +36,7 @@ En este cuerpo utilizamos un rectángulo como forma física, cada cuerpo que uti
 De la misma formas agregamos un cuerpos físico al al cubo con cara (el jugador), Esta vez utilizado una forma generada por la clase utilidades `GeometryUtilities`: 
 
 ```java
+...
 RigidBody2D playerBody2D = new RigidBody2D();
 BodyFixture bodyFixture = new BodyFixture(GeometryUtilities.createRectangle(sprite.getWidth(), sprite.getHeight()));
 
@@ -44,6 +45,7 @@ playerBody2D.setMass(MassType.NORMAL);
 
 geom.addControl(playerBody2D);
 dyn4jAppState.getPhysicsSpace().addBody(playerBody2D);
+...
 ```
 
 `GeometryUtilities` es una clase auxiliar que evitar una confusión con el objeto-clase `com.jme3.scene.Geometry` (JME3) y `org.dyn4j.geometry.Geometry` (Dyn4j).
