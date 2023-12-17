@@ -33,7 +33,7 @@ En este cuerpo utilizamos un rectángulo como forma física, cada cuerpo que uti
 
 ### Cuerpo - Jugador
 
-De la misma formas agregamos un cuerpos físico al al cubo con cara (el jugador), Esta vez utilizado una formas generada por la clase utilidades `GeometryUtilities`: 
+De la misma formas agregamos un cuerpos físico al al cubo con cara (el jugador), Esta vez utilizado una forma generada por la clase utilidades `GeometryUtilities`: 
 
 ```java
 RigidBody2D playerBody2D = new RigidBody2D();
