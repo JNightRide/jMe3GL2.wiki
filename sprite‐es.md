@@ -15,7 +15,7 @@ Para dar transparencia a una geometría, es necesario establecer esta propiedad 
 
 >  **NOTA**
 >
-> jMe3GL2 utiliza una escala de 0 - 100% para generar los sprite, si tienes una textura que mide 10x20px, para no deformarlo utilizaremos los siguientes escalas los siguientes escalas: (1.0, 2.0) ó (2.0, 1.0) ya que el ancho es el doble que el largo.
+> jMe3GL2 utiliza una escala de 0 - 100% para generar los sprite, si tienes una textura que mide 10x20px, para no deformarlo utilizaremos los siguientes escalas: (1.0, 2.0) ó (2.0, 1.0) ya que el ancho es el doble que el largo.
 
 ## PROPIEDADES [ Malla Sprite ]
 
