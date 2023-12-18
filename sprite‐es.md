@@ -41,4 +41,4 @@ los siguientes son:
 
 ***
 
-> [Next](https://github.com/JNightRide/jMe3GL2/wiki/terreno%E2%80%90es)
+> [Siguiente](https://github.com/JNightRide/jMe3GL2/wiki/terreno%E2%80%90es)
