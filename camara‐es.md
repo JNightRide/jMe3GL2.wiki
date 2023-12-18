@@ -33,3 +33,6 @@ camera2DRenderer.setClipping(new Vector2f(0, 0), new Vector2f(20, 20);
 camera2DRenderer.setOffset(new Vector2f(2, 3));
 ....
 ```
+
+***
+> [Siguiente](https://github.com/JNightRide/jMe3GL2/wiki/tilemap%E2%80%90es)
