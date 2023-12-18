@@ -48,7 +48,7 @@ dyn4jAppState.getPhysicsSpace().addBody(playerBody2D);
 ...
 ```
 
-`GeometryUtilities` es una clase auxiliar que evitar una confusión con el objeto-clase `com.jme3.scene.Geometry` (JME3) y `org.dyn4j.geometry.Geometry` (Dyn4j).
+`GeometryUtilities` is a helper class to avoid confusion with the class `com.jme3.scene.Geometry` (JME3) and `org.dyn4j.geometry.Geometry` (Dyn4j).
 
 ## CODE [DEBUGGER]
 At the moment your code should have the following: 
