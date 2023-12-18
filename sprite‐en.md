@@ -17,7 +17,7 @@ To make a geometry transparent, you must set this property to:
 >
 > jMe3GL2 uses a scale of 0 - 100% to generate the sprites, if you have a texture that measures 10x20px, in order not to deform it we will use the following scales: (1.0, 2.0) or (2.0, 1.0), since the width is twice the high.
 
-## PROPIEDADES [ Malla Sprite ]
+## PROPERTIES [ Sprite Mesh ]
 
 The **jme3gl2.scene.shape.Sprite** object has 2 constructors, the first where it only requires 2 parameters, which are the dimensions of your sprite to create.:
 `Sprite(float width, float height)`
