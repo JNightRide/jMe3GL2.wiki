@@ -87,4 +87,4 @@ rootNode.attachChild(boxGeom);
 ```
 
 ***
-> [Siguiente](https://github.com/JNightRide/jMe3GL2/wiki/tilemap%E2%80%90es)
+> [Siguiente](https://github.com/JNightRide/jMe3GL2/wiki/camara%E2%80%90es)
