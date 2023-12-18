@@ -1,4 +1,4 @@
-# Background and Terrain
+# Background - Terrain
 
 > ## Background
 
