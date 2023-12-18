@@ -41,4 +41,4 @@ the following are:
 
 ***
 
-> [Siguiente]()
+> [Next]()
