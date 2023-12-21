@@ -193,7 +193,7 @@ tile.setProperties(tilPro.clone());
 tileMapPer.addTile(tile);
 ```
 
-Each `Tile` necessarily has a Properties object where the characteristics of each sprite are housed. This object can store all primitive, saveable, buffer, and big-number data types.
+Each `Tile` necessarily has a `Properties` object where the characteristics of each sprite are housed. This object can store all primitive, saveable, buffer, and big-number data types.
 
 It requires a little more work, but the result may surprise you. It all depends on your imagination...
 
