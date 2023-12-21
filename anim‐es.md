@@ -64,7 +64,7 @@ rootNode.attachChild(animGeom);
 
 ##  RibbonBoxAnimationSprite
 
-Es una combinación entre IndexAnimatedSprite y AnimatedSprite, con este tipo de animaciones podemos unir dos texturas animadas en una sola (independientemete) y recorrerlas con posiciones. 
+Es una combinación entre `IndexAnimatedSprite` y `AnimatedSprite`, con este tipo de animaciones podemos unir dos texturas animadas en una sola (independientemete) y recorrerlas con posiciones. 
 
 ### Ejemplo:
 ```java
