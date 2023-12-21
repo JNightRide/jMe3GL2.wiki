@@ -29,9 +29,9 @@ En este caso hay 22 x 12, se utiliza lo siguiente `getTileMap(String id, String 
 
 Es posible que el método anterior quede corto, para ello es necesario crear una renderizador personalizado para tus TileMap, implementando:
 
-* **Tilesheet**: Administrador de los gestores del TileMap. 
-* **SpritesheetPhysics**: Gestiona  los cuerpos físicos de los Tile que se agregan al nodo TileMap.
-* **Spritesheet**: El encargado de crear la geometría (modelos 2.5D) del TileMap.
+* **Tilesheet**: Administrador de los gestores del `TileMap`. 
+* **SpritesheetPhysics**: Gestiona  los cuerpos físicos de los `Tile` que se agregan al nodo `TileMap`.
+* **Spritesheet**: El encargado de crear la geometría (modelos 2.5D) del `TileMap`.
 
 ### Ejemplo:
 
@@ -138,7 +138,7 @@ public class MyTilesheet implements Tilesheet {
 }
 ```
 
-Ahora podemos proceder a crear nuestro TileMap personalizado con la propiedades que nosotros personalizamos.
+Ahora podemos proceder a crear nuestro `TileMap` personalizado con las propiedades que personalicemos.
 
 > NOTA: 
 >
