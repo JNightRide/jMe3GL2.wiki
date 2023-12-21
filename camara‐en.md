@@ -26,10 +26,10 @@ camera2DRenderer.setTarget(geom);
 We can remove the camera by following a target or moving it to a certain desired distance.
 ```java
 ....
-/* un recorte. */
+/* a clipping. */
 camera2DRenderer.setClipping(new Vector2f(0, 0), new Vector2f(20, 20);
         
-/* desplazamiento */
+/* off-set */
 camera2DRenderer.setOffset(new Vector2f(2, 3));
 ....
 ```
