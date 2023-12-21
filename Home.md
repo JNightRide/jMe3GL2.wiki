@@ -1,14 +1,14 @@
 # jMe3GL2 - v2.5.0
 
-> **Nota**
+> **Note**
 >
-> La documentación de jMe3GL2 está disponible en 2 idiomas
+> jMe3GL2 documentation is available in 2 languages
 
-¡Bienvenido a la documentación oficial de **jMe3GL2**!
+Welcome to the official **jMe3GL2** documentation!
 
-## Antes de que empieces
+## Before you start
 
-Antes de que empieces con esta serie de tutoriales, primero debes tener conocimientos previos del lenguaje Java, conocer la base de jMonkeyEngine 3 así como Dyn4j.
+Before starting this series of tutorials, you must first have prior knowledge of the Java language, know the basics of jMonkeyEngine 3 as well as Dyn4j.
 
 * [es][  Empezar  ](https://github.com/JNightRide/jMe3GL2/wiki/sprite%E2%80%90es)
 * [en][Get Started](https://github.com/JNightRide/jMe3GL2/wiki/sprite%E2%80%90en)
