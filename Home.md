@@ -12,3 +12,9 @@ Before starting this series of tutorials, you must first have prior knowledge of
 
 * [es][  Empezar  ](https://github.com/JNightRide/jMe3GL2/wiki/sprite%E2%80%90es)
 * [en][Get Started](https://github.com/JNightRide/jMe3GL2/wiki/sprite%E2%80%90en)
+
+## First game (2D)
+
+Now that you are familiar with jMe3GL2, it's time to create your first GGG game (JME3 version of the Godot game).
+
+[Go to tutorial]()
