@@ -8,7 +8,7 @@ camera2DRenderer.getJme3GL2Camera().setProperty("InterpolationByTPF", false);
 stateManager.attach(camera2DRenderer);
 ```
 
-Hay 2 tipos de gestionar la cámara:
+Hay 2 tipos para gestionar la cámara:
 1. **GLRendererType.GL_2D**: Configura la cámara con un proyección paralela (esto ayuda que la profundidad de los sprites colocados en escena no tengan interacción directamente con la cámara )
 2. **GLRendererType.GL_3D**: Este tipo permite utilizar la cámara 3D en un escenario 2D, con esto podemos utilizar funciones u objetos dedicados al 3D de JME3 sin limitarnos o a crear uno propio (como algunos postprocesados).
 
