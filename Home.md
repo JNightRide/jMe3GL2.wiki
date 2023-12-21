@@ -15,6 +15,6 @@ Before starting this series of tutorials, you must first have prior knowledge of
 
 ## First game (2D)
 
-Now that you are familiar with jMe3GL2, it's time to create your first GGG game (JME3 version of the Godot game).
+Now that you are familiar with jMe3GL2, it's time to create your first **DodgetheCreeps** game (JME3 version of the Godot game).
 
 [Go to tutorial]()
