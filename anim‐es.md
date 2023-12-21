@@ -5,7 +5,7 @@
 * AnimatedSprite
 * RibbonBoxAnimationSprite
 
-> NOTA: Siempre las animaciones van agregadas como control de las geometrías, y limita su velocidad para que las animaciones se apliquen por igual en cualquier equipo.
+> NOTA: Siempre las animaciones van agregadas como control de las geometrías, y siempre hay que limitar su velocidad para que las animaciones se apliquen por igual en cualquier equipo.
 
 ## IndexAnimatedSprite
 
