@@ -2,7 +2,7 @@
 
 > **Nota**
 >
-> La documentación de jMe3GL2 está disponible en 2 idiomas(_EN PROCESO_)
+> La documentación de jMe3GL2 está disponible en 2 idiomas
 
 ¡Bienvenido a la documentación oficial de **jMe3GL2**!
 
